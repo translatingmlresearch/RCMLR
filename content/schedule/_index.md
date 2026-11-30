@@ -6,7 +6,7 @@ title = "Schedule"
 .agenda { width: 100%; border-collapse: collapse; text-align: left; table-layout: fixed; }
 .agenda td { padding: 10px 12px; vertical-align: top; border-bottom: 1px solid rgba(255,255,255,0.15); }
 .agenda td.time { white-space: nowrap; font-weight: bold; }
-.session-title { text-align: left; font-size: 1.35rem; margin: 0 0 20px 0; padding-left: 12px; }
+.session-title { text-align: left; font-size: 1.5rem; font-weight: bold; margin: 0 0 20px 0; padding-left: 12px; }
 .break-label { text-align: center; font-style: italic; margin: 0; padding: 0; }
 section.content:has(.break-label) { padding-top: 0.6rem !important; padding-bottom: 0.6rem !important; }
 @media (max-width: 640px) {
@@ -56,7 +56,7 @@ section.content:has(.break-label) { padding-top: 0.6rem !important; padding-bott
 <tbody>
 <tr><td class="time">13:15–13:45</td><td>Invited talk</td><td>Mercy Asiedu (Google Research)</td></tr>
 <tr><td class="time">13:45–14:15</td><td>Invited talk</td><td>Lyle Palmer (Adelaide University)</td></tr>
-<tr><td class="time">14:15–15:00</td><td>Contributed talks (best posters): 3 × 10 min + 5 min Q&amp;A</td><td>Poster authors</td></tr>
+<tr><td class="time">14:15–15:00</td><td>Contributed talks Q&amp;A</td><td>Best posters</td></tr>
 </tbody>
 </table>
 
@@ -72,7 +72,7 @@ section.content:has(.break-label) { padding-top: 0.6rem !important; padding-bott
 <colgroup><col style="width: 140px;"><col style="width: 38%;"><col></colgroup>
 <tbody>
 <tr><td class="time">15:15–15:45</td><td>Keynote</td><td>Fang Chen (University of Technology Sydney)</td></tr>
-<tr><td class="time">15:45–16:05</td><td>Invited talk (case study)</td><td>Hanna Suominen (Australian National University)</td></tr>
+<tr><td class="time">15:45–16:05</td><td>Invited talk</td><td>Hanna Suominen (Australian National University)</td></tr>
 <tr><td class="time">16:05–16:50</td><td>Panel: “From Diagnosis to Practice: How Can We Close the AI Translation Gap?”</td><td><strong>Moderator:</strong> Mohana Basu (Nature)<br><strong>Panelists:</strong> Lyle Palmer (Adelaide University), Fang Chen (UTS), Hanna Suominen (ANU), Mercy Asiedu (Google Research)</td></tr>
 <tr><td class="time">16:50–Close</td><td>Closing remarks</td><td>Julia Meister (RCMLR Organizing Team)</td></tr>
 </tbody>
