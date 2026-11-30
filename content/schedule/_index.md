@@ -25,7 +25,7 @@ title = "Schedule"
 
 {{ new_block() }}
 
-<p class="break-label"><strong>10:00–10:15</strong> &nbsp; Coffee break</p>
+<p class="break-label"><strong>10:00–10:15</strong> &nbsp; Break</p>
 
 {{ new_block() }}
 
@@ -41,7 +41,7 @@ title = "Schedule"
 
 {{ new_block() }}
 
-<p class="break-label"><strong>12:00–13:15</strong> &nbsp; Poster session &amp; lunch</p>
+<p class="break-label"><strong>12:00–13:15</strong> &nbsp; Poster session &amp; Lunch</p>
 
 {{ new_block() }}
 
@@ -57,7 +57,7 @@ title = "Schedule"
 
 {{ new_block() }}
 
-<p class="break-label"><strong>15:00–15:15</strong> &nbsp; Coffee break</p>
+<p class="break-label"><strong>15:00–15:15</strong> &nbsp; Break</p>
 
 {{ new_block() }}
 
