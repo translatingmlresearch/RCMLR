@@ -29,5 +29,3 @@ title = "Speakers"
         "speakers/Liesbeth Venema.png",
         "speakers/Anna B.jpg",
     ]) }}
-
-<p style="text-align: center;">A full agenda will be shared in advance of the workshop.</p>
