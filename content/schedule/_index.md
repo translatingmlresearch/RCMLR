@@ -6,7 +6,7 @@ title = "Schedule"
 .agenda { width: 100%; border-collapse: collapse; text-align: left; table-layout: fixed; }
 .agenda td { padding: 10px 12px; vertical-align: top; border-bottom: 1px solid rgba(255,255,255,0.15); }
 .agenda td.time { white-space: nowrap; font-weight: bold; }
-.session-title { text-align: left; margin: 0 0 20px 0; padding-left: 12px; }
+.session-title { text-align: left; font-size: 1.35rem; margin: 0 0 20px 0; padding-left: 12px; }
 .break-label { text-align: center; font-style: italic; margin: 0; padding: 0; }
 section.content:has(.break-label) { padding-top: 0.6rem !important; padding-bottom: 0.6rem !important; }
 @media (max-width: 640px) {
