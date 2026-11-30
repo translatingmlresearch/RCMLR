@@ -7,7 +7,8 @@ title = "Schedule"
 .agenda td { padding: 10px 12px; vertical-align: top; border-bottom: 1px solid rgba(255,255,255,0.15); }
 .agenda td.time { white-space: nowrap; font-weight: bold; }
 .session-title { text-align: left; margin: 0 0 20px 0; padding-left: 12px; }
-.break-label { text-align: center; font-style: italic; font-size: 0.9em; margin: 16px 0 0 0; padding: 6px 12px; background: rgba(255,255,255,0.05); border-top: 1px solid rgba(255,255,255,0.15); border-bottom: 1px solid rgba(255,255,255,0.15); }
+.break-label { text-align: center; font-style: italic; margin: 0; padding: 0; }
+section.content:has(.break-label) { padding-top: 0.6rem !important; padding-bottom: 0.6rem !important; }
 @media (max-width: 640px) {
   .agenda tr { display: block; padding: 8px 0; border-bottom: 1px solid rgba(255,255,255,0.15); }
   .agenda td { display: block; border: none; padding: 2px 0; width: auto; }
@@ -25,6 +26,8 @@ title = "Schedule"
 </tbody>
 </table>
 
+{{ new_block() }}
+
 <p class="break-label"><strong>Break</strong></p>
 
 {{ new_block() }}
@@ -40,6 +43,8 @@ title = "Schedule"
 </tbody>
 </table>
 
+{{ new_block() }}
+
 <p class="break-label"><strong>Poster session &amp; Lunch</strong></p>
 
 {{ new_block() }}
@@ -54,6 +59,8 @@ title = "Schedule"
 <tr><td class="time">14:15–15:00</td><td>Contributed talks (best posters): 3 × 10 min + 5 min Q&amp;A</td><td>Poster authors</td></tr>
 </tbody>
 </table>
+
+{{ new_block() }}
 
 <p class="break-label"><strong>Break</strong></p>
 
