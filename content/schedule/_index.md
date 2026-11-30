@@ -79,3 +79,7 @@ section.content:has(.break-label) { padding-top: 0.5rem !important; padding-bott
 <tr><td class="time">16:50–Close</td><td>Closing remarks</td><td>Julia Meister (RCMLR Organizing Team)</td></tr>
 </tbody>
 </table>
+
+{{ new_block() }}
+
+<p class="break-label"><strong>End</strong></p>
