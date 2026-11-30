@@ -8,7 +8,7 @@ A persistent gap has emerged between what machine learning systems can deliver i
 
 This gap persists for several reasons — among them, that the technical conventions and vocabulary which make machine learning findings legible within the field don't translate cleanly to the researchers, clinicians, policymakers and communicators who must interpret and act on them; that reporting standards remain inconsistent and poorly adhered to across the full biomedical pipeline; and that commercial and funding pressures create real incentives to overstate what the evidence actually supports.
 
-This workshop treats structured interdisciplinary dialogue as the method for closing that gap: bringing machine learning researchers into direct exchange with domain scientists, clinicians, policymakers, journalists and science communicators and using real-world case studies to better understand the challenges and identify practical solutions.
+This workshop treats structured interdisciplinary dialogue as the method for closing that gap. It brings machine learning researchers into direct exchange with domain scientists, clinicians, policymakers, journalists and science communicators, using real-world case studies to better understand the challenges and identify practical solutions.
 
 
 
