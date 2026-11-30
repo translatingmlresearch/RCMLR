@@ -3,19 +3,21 @@ title = "Schedule"
 +++
 
 <style>
-.agenda { width: 100%; border-collapse: collapse; text-align: left; }
+.agenda { width: 100%; border-collapse: collapse; text-align: left; table-layout: fixed; }
 .agenda td { padding: 10px 12px; vertical-align: top; border-bottom: 1px solid rgba(255,255,255,0.15); }
-.agenda td.time { white-space: nowrap; font-weight: bold; width: 140px; }
-.break-label { text-align: center; font-style: italic; margin: 0; padding: 4px 0; }
+.agenda td.time { white-space: nowrap; font-weight: bold; }
+.session-title { text-align: left; margin: 0 0 20px 0; padding-left: 12px; }
+.break-label { text-align: center; font-style: italic; font-size: 0.9em; margin: 16px 0 0 0; padding: 6px 12px; background: rgba(255,255,255,0.05); border-top: 1px solid rgba(255,255,255,0.15); border-bottom: 1px solid rgba(255,255,255,0.15); }
 @media (max-width: 640px) {
   .agenda tr { display: block; padding: 8px 0; border-bottom: 1px solid rgba(255,255,255,0.15); }
   .agenda td { display: block; border: none; padding: 2px 0; width: auto; }
 }
 </style>
 
-<h2 style="text-align: center;">Session 1: Scene setting</h2>
+<h2 class="session-title">Session 1: Scene setting</h2>
 
 <table class="agenda">
+<colgroup><col style="width: 140px;"><col style="width: 38%;"><col></colgroup>
 <tbody>
 <tr><td class="time">09:00–09:10</td><td>Opening remarks</td><td>RCMLR workshop team</td></tr>
 <tr><td class="time">09:10–09:30</td><td>Scene setter</td><td>Liesbeth Venema (Nature Machine Intelligence)</td></tr>
@@ -23,15 +25,14 @@ title = "Schedule"
 </tbody>
 </table>
 
-{{ new_block() }}
-
 <p class="break-label"><strong>Break</strong></p>
 
 {{ new_block() }}
 
-<h2 style="text-align: center;">Session 2: AI in early discovery</h2>
+<h2 class="session-title">Session 2: AI in early discovery</h2>
 
 <table class="agenda">
+<colgroup><col style="width: 140px;"><col style="width: 38%;"><col></colgroup>
 <tbody>
 <tr><td class="time">10:15–10:45</td><td>Invited talk</td><td>Joseph Powell (Garvan Institute)</td></tr>
 <tr><td class="time">10:45–11:15</td><td>Invited talk</td><td>Natasha Latysheva (Google DeepMind)</td></tr>
@@ -39,15 +40,14 @@ title = "Schedule"
 </tbody>
 </table>
 
-{{ new_block() }}
-
 <p class="break-label"><strong>Poster session &amp; Lunch</strong></p>
 
 {{ new_block() }}
 
-<h2 style="text-align: center;">Session 3: AI in clinical applications</h2>
+<h2 class="session-title">Session 3: AI in clinical applications</h2>
 
 <table class="agenda">
+<colgroup><col style="width: 140px;"><col style="width: 38%;"><col></colgroup>
 <tbody>
 <tr><td class="time">13:15–13:45</td><td>Invited talk</td><td>Mercy Asiedu (Google Research)</td></tr>
 <tr><td class="time">13:45–14:15</td><td>Invited talk</td><td>Lyle Palmer (Adelaide University)</td></tr>
@@ -55,15 +55,14 @@ title = "Schedule"
 </tbody>
 </table>
 
-{{ new_block() }}
-
 <p class="break-label"><strong>Break</strong></p>
 
 {{ new_block() }}
 
-<h2 style="text-align: center;">Session 4: Reflections and solutions</h2>
+<h2 class="session-title">Session 4: Reflections and solutions</h2>
 
 <table class="agenda">
+<colgroup><col style="width: 140px;"><col style="width: 38%;"><col></colgroup>
 <tbody>
 <tr><td class="time">15:15–15:45</td><td>Keynote</td><td>Fang Chen (University of Technology Sydney)</td></tr>
 <tr><td class="time">15:45–16:05</td><td>Invited talk (case study)</td><td>Hanna Suominen (Australian National University)</td></tr>
