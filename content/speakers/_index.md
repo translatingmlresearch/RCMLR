@@ -2,8 +2,6 @@
 title = "Speakers"
 +++
 
-<h1 style="text-align: center;">Speakers and panellists</h1>
-
 {{ grid(
     text = [
         ["Fang Chen","University of Technology Sydney"],
