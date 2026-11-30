@@ -7,7 +7,7 @@ title = "Schedule"
 .agenda td { padding: 8px 12px; vertical-align: top; border-bottom: 1px solid rgba(255,255,255,0.15); }
 .agenda td.time { white-space: nowrap; font-weight: bold; }
 .session-title { text-align: left; font-size: 1.5rem; font-weight: bold; margin: 0 0 12px 0; padding-left: 12px; }
-  .session-title.first-session { margin-top: 1.5rem; }
+section.content:has(.first-session) { padding-top: 2.5rem !important; }
 .break-label { text-align: center; font-style: italic; margin: 0; padding: 0; }
 section.content { padding-top: 1.25rem !important; padding-bottom: 1.25rem !important; }
 section.content:has(.break-label) { padding-top: 0.5rem !important; padding-bottom: 0.5rem !important; }
