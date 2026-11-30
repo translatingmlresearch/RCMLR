@@ -4,11 +4,12 @@ title = "Schedule"
 
 <style>
 .agenda { width: 100%; border-collapse: collapse; text-align: left; table-layout: fixed; }
-.agenda td { padding: 10px 12px; vertical-align: top; border-bottom: 1px solid rgba(255,255,255,0.15); }
+.agenda td { padding: 8px 12px; vertical-align: top; border-bottom: 1px solid rgba(255,255,255,0.15); }
 .agenda td.time { white-space: nowrap; font-weight: bold; }
-.session-title { text-align: left; font-size: 1.5rem; font-weight: bold; margin: 0 0 20px 0; padding-left: 12px; }
+.session-title { text-align: left; font-size: 1.5rem; font-weight: bold; margin: 0 0 12px 0; padding-left: 12px; }
 .break-label { text-align: center; font-style: italic; margin: 0; padding: 0; }
-section.content:has(.break-label) { padding-top: 0.6rem !important; padding-bottom: 0.6rem !important; }
+section.content { padding-top: 1.25rem !important; padding-bottom: 1.25rem !important; }
+section.content:has(.break-label) { padding-top: 0.5rem !important; padding-bottom: 0.5rem !important; }
 @media (max-width: 640px) {
   .agenda tr { display: block; padding: 8px 0; border-bottom: 1px solid rgba(255,255,255,0.15); }
   .agenda td { display: block; border: none; padding: 2px 0; width: auto; }
