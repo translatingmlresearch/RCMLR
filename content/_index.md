@@ -2,7 +2,7 @@
 title = "Responsible Communication of Machine Learning Research in Biomedicine"
 +++
 
-<p style="text-align: center; font-size: 1.2em;"><strong>The 'Responsible Communication of Machine Learning Research in Biomedicine' workshop will bridge the translation gap between machine learning researchers and the domain scientists, clinicians and policymakers who must interpret and act on their findings.</strong></p>
+<p style="text-align: center; font-size: 1.2em;"><strong>The 'Responsible Communication of Machine Learning Research in Biomedicine' workshop examines the growing gap between what AI systems can deliver in biomedicine and how that is communicated and understood.</strong></p>
 
 A persistent gap has emerged between what machine learning systems can deliver in biomedical contexts and how their capabilities are communicated to those who use or regulate them. From discovery-stage systems such as AlphaFold and agentic AI Scientist platforms whose unchecked capability claims rapidly enter public discourse, to diagnostic and clinical decision-making tools where limitations in the real-world setting remain poorly understood.
 
