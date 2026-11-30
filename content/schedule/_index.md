@@ -25,7 +25,7 @@ title = "Schedule"
 
 {{ new_block() }}
 
-<p class="break-label"><strong>10:00–10:15</strong> &nbsp; Break</p>
+<p class="break-label"><strong>Break</strong></p>
 
 {{ new_block() }}
 
@@ -35,13 +35,13 @@ title = "Schedule"
 <tbody>
 <tr><td class="time">10:15–10:45</td><td>Invited talk</td><td>Joseph Powell (Garvan Institute)</td></tr>
 <tr><td class="time">10:45–11:15</td><td>Invited talk</td><td>Natasha Latysheva (Google DeepMind)</td></tr>
-<tr><td class="time">11:15–12:00</td><td>Panel: “AI Capability Claims in Biomedical Research: Keeping Up with the Evidence”</td><td><strong>Intro and moderator:</strong> Brittany Trang (STAT News)<br><strong>Panelists:</strong> Kimberlee Weatherall (University of Sydney), Joseph Powell (Garvan Institute), Natasha Latysheva (Google DeepMind), Anna Banaszak (Phylo)</td></tr>
+<tr><td class="time">11:15–12:00</td><td>Panel: “AI Capability Claims in Biomedical Research: Keeping Up with the Evidence”</td><td><strong>Moderator:</strong> Brittany Trang (STAT News)<br><strong>Panelists:</strong> Kimberlee Weatherall (University of Sydney), Joseph Powell (Garvan Institute), Natasha Latysheva (Google DeepMind), Anna Banaszak (Phylo)</td></tr>
 </tbody>
 </table>
 
 {{ new_block() }}
 
-<p class="break-label"><strong>12:00–13:15</strong> &nbsp; Poster session &amp; Lunch</p>
+<p class="break-label"><strong>Poster session &amp; Lunch</strong></p>
 
 {{ new_block() }}
 
@@ -57,7 +57,7 @@ title = "Schedule"
 
 {{ new_block() }}
 
-<p class="break-label"><strong>15:00–15:15</strong> &nbsp; Break</p>
+<p class="break-label"><strong>Break</strong></p>
 
 {{ new_block() }}
 
@@ -67,7 +67,7 @@ title = "Schedule"
 <tbody>
 <tr><td class="time">15:15–15:45</td><td>Keynote</td><td>Fang Chen (University of Technology Sydney)</td></tr>
 <tr><td class="time">15:45–16:05</td><td>Invited talk (case study)</td><td>Hanna Suominen (Australian National University)</td></tr>
-<tr><td class="time">16:05–16:50</td><td>Panel: “From Diagnosis to Practice: How Can We Close the AI Translation Gap?”</td><td><strong>Intro and moderator:</strong> Mohana Basu (Nature)<br><strong>Panelists:</strong> Lyle Palmer (Adelaide University), Fang Chen (UTS), Hanna Suominen (ANU), Mercy Asiedu (Google Research)</td></tr>
+<tr><td class="time">16:05–16:50</td><td>Panel: “From Diagnosis to Practice: How Can We Close the AI Translation Gap?”</td><td><strong>Moderator:</strong> Mohana Basu (Nature)<br><strong>Panelists:</strong> Lyle Palmer (Adelaide University), Fang Chen (UTS), Hanna Suominen (ANU), Mercy Asiedu (Google Research)</td></tr>
 <tr><td class="time">16:50–Close</td><td>Closing remarks</td><td>RCMLR workshop team</td></tr>
 </tbody>
 </table>
