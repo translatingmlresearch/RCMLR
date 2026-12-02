@@ -56,9 +56,9 @@ section.content:has(.break-label) { padding-top: 0.5rem !important; padding-bott
 <table class="agenda">
 <colgroup><col style="width: 140px;"><col style="width: 38%;"><col></colgroup>
 <tbody>
-<tr><td class="time">13:15–13:45</td><td>Invited talk</td><td>Mercy Asiedu (Google Research)</td></tr>
-<tr><td class="time">13:45–14:15</td><td>Invited talk</td><td>Lyle Palmer (Adelaide University)</td></tr>
-<tr><td class="time">14:15–15:00</td><td>Contributed talks Q&amp;A</td><td>Best posters</td></tr>
+<tr><td class="time">13:00–13:30</td><td>Invited talk</td><td>Mercy Asiedu (Google Research)</td></tr>
+<tr><td class="time">13:30–14:00</td><td>Invited talk</td><td>Lyle Palmer (Adelaide University)</td></tr>
+<tr><td class="time">14:00–14:45</td><td>Poster orals</td><td>Stephen Peng (Boston Consulting Group), Alyssa Unell (Stanford University), Saanvi Subramanian (CalTech)</td></tr>
 </tbody>
 </table>
 
@@ -73,10 +73,10 @@ section.content:has(.break-label) { padding-top: 0.5rem !important; padding-bott
 <table class="agenda">
 <colgroup><col style="width: 140px;"><col style="width: 38%;"><col></colgroup>
 <tbody>
-<tr><td class="time">15:15–15:45</td><td>Keynote</td><td>Fang Chen (University of Technology Sydney)</td></tr>
-<tr><td class="time">15:45–16:05</td><td>Invited talk</td><td>Hanna Suominen (Australian National University)</td></tr>
-<tr><td class="time">16:05–16:50</td><td>Panel: “From Diagnosis to Practice: How Can We Close the AI Translation Gap?”</td><td><strong>Moderator:</strong> Mohana Basu (Nature)<br><strong>Panelists:</strong> Lyle Palmer (Adelaide University), Fang Chen (UTS), Hanna Suominen (ANU), Mercy Asiedu (Google Research)</td></tr>
-<tr><td class="time">16:50–Close</td><td>Closing remarks</td><td>Julia Meister (RCMLR Organizing Team)</td></tr>
+<tr><td class="time">15:05–15:35</td><td>Keynote</td><td>Fang Chen (University of Technology Sydney)</td></tr>
+<tr><td class="time">15:35–15:55</td><td>Invited talk</td><td>Hanna Suominen (Australian National University)</td></tr>
+<tr><td class="time">15:55–16:40</td><td>Panel: “From Diagnosis to Practice: How Can We Close the AI Translation Gap?”</td><td><strong>Moderator:</strong> Mohana Basu (Nature)<br><strong>Panelists:</strong> Fang Chen (UTS), Hanna Suominen (ANU), Mercy Asiedu (Google Research), Lyle Palmer (Adelaide University)</td></tr>
+<tr><td class="time">16:40–Close</td><td>Closing remarks</td><td>Julia Meister (RCMLR Organizing Team)</td></tr>
 </tbody>
 </table>
 
