@@ -74,7 +74,7 @@ section.content:has(.break-label) { padding-top: 0.5rem !important; padding-bott
 <colgroup><col style="width: 140px;"><col style="width: 45%;"><col></colgroup>
 <tbody>
 <tr><td class="time">15:05–15:35</td><td>Keynote: Closing the AI Trust Gap: From Capability Claims to Measurable Assurance</td><td>Fang Chen (University of Technology Sydney)</td></tr>
-<tr><td class="time">15:35–15:55</td><td>Case study: Deeply Personalised Computing Matters: Our Health in Our Hands as a Case Study on Closing the Translation Gap</td><td>Hanna Suominen (Australian National University)</td></tr>
+<tr><td class="time">15:35–15:55</td><td>Invited talk: Deeply Personalised Computing Matters: Our Health in Our Hands as a Case Study on Closing the Translation Gap</td><td>Hanna Suominen (Australian National University)</td></tr>
 <tr><td class="time">15:55–16:40</td><td>Panel: From Diagnosis to Practice: How Can We Close the Translation Gap in Biomedical AI?</td><td><strong>Moderator:</strong> Mohana Basu (Nature)<br><strong>Panelists:</strong> Fang Chen (UTS), Hanna Suominen (ANU), Mercy Asiedu (Google Research), Lyle Palmer (Adelaide University)</td></tr>
 <tr><td class="time">16:40–Close</td><td>Closing remarks</td><td>Julia Meister (RCMLR Organizing Team)</td></tr>
 </tbody>
