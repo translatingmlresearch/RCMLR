@@ -14,7 +14,7 @@ title = "Speakers"
         ["Mercy Asiedu","Google Research"],
         ["Lyle Palmer","Adelaide University"],
         ["Fang Chen","University of Technology Sydney"],
-        ["Hanna Suominen","ANU / CSIRO Data61"],
+        ["Hanna Suominen","Australian National University"],
     ],
     images = [
         "speakers/Liesbeth Venema.png",
