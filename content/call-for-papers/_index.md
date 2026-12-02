@@ -31,7 +31,7 @@ We particularly encourage:
 
 <h2 style="text-align: center;">Paper submission guidelines</h2>
 
-**OpenReview profile:** <mark>All authors and reviewers must have an OpenReview profile by the submission deadline. New profiles created without an institutional email can take up to two weeks to be moderated and activated</mark>; profiles created with an institutional email are activated automatically (see the NeurIPS [Main Track Handbook](https://neurips.cc/Conferences/2026/MainTrackHandbook) for more information).
+**OpenReview profile:** All authors and reviewers must have an OpenReview profile by the submission deadline. New profiles created without an institutional email can take up to two weeks to be moderated and activated; profiles created with an institutional email are activated automatically (see the NeurIPS [Main Track Handbook](https://neurips.cc/Conferences/2026/MainTrackHandbook) for more information).
 
 **Novelty:** Submissions must be novel and not already published in an archival form elsewhere (including the NeurIPS 2026 main track, evaluations and datasets track, or position paper track).
 
@@ -101,15 +101,6 @@ The tracks below are illustrative examples of relevant themes. We welcome submis
 * Communication across the research-to-clinic pipeline
 * Cross-cultural studies of AI perception and understanding in biomedical and healthcare contexts
 * How cultural and linguistic framing shape ML communication effectiveness
-
-
-{{ new_block() }}
-
-
-
-<h2 style="text-align: center;">Presentation opportunities</h2>
-
-<p style="text-align: center;">Accepted papers will be presented in an interactive poster session on the day of the workshop. A subset of papers will be selected for presentation in short contributed talks with Q&As.</p>
 
 
 
