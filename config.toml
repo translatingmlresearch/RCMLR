@@ -13,7 +13,7 @@ highlight_code = false
 smart_punctuation = true
 
 [extra]
-title = {tagline = "NeurIPS Workshop", title = "Responsible Communication of Machine Learning Research in Biomedicine", subtitles = ["Sydney, Australia", "12 December 2026", "Room MR E5.4 & 5 • Sydney ICC"]}
+title = {tagline = "NeurIPS Workshop", title = "Responsible Communication of Machine Learning Research in Biomedicine", subtitles = ["MR E5.4 & 5 • Sydney ICC", "12 December 2026"]}
 banner = {extension = "jpg", size = "fit-height", fade = true}
 buttons = [{name = "Home", url = "/RCMLR/"}, {name = "Schedule", url = "/RCMLR/schedule/"}, {name = "Speakers", url = "/RCMLR/speakers/"}, {name = "Call for papers", url = "/RCMLR/call-for-papers/"}]
 header_pages = []
