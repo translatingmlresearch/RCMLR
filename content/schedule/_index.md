@@ -58,9 +58,7 @@ section.content:has(.break-label) { padding-top: 0.5rem !important; padding-bott
 <tbody>
 <tr><td class="time">13:00–13:30</td><td>Invited talk</td><td>Mercy Asiedu (Google Research)</td></tr>
 <tr><td class="time">13:30–14:00</td><td>Invited talk: Deep Learning in Medicine: Some Lessons from Epidemiology and Genomics</td><td>Lyle Palmer (Adelaide University)</td></tr>
-<tr><td class="time">14:00–14:15</td><td>Poster oral: Guardrail erosion in domain fine-tuned large language models: A paired audit of knowledge-centric abstention in biomedical LLMs</td><td>Stephen Peng (Boston Consulting Group)</td></tr>
-<tr><td class="time">14:15–14:30</td><td>Poster oral: Deployment-Centered Evaluation: A Case Study on User Feedback with EHR-Integrated Language Models</td><td>Alyssa Unell (Stanford University)</td></tr>
-<tr><td class="time">14:30–14:45</td><td>Poster oral: Right Number, Wrong Conclusion: Seven Failures in Clinical ML Evaluation</td><td>Saanvi Subramanian (CalTech)</td></tr>
+<tr><td class="time">14:00–14:45</td><td>Poster orals</td><td>Stephen Peng (Boston Consulting Group), Alyssa Unell (Stanford University), Saanvi Subramanian (CalTech)</td></tr>
 </tbody>
 </table>
 
