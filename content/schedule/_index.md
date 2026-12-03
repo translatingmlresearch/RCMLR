@@ -25,7 +25,8 @@ title = "Schedule"
 .panel-line .person { display: inline; margin: 0; }
 .panel-line .person:not(:last-child)::after { content: ","; color: var(--muted); margin-right: 0.35em; }
 
-.session-title { text-align: left; font-size: 1.5rem; font-weight: bold; line-height: 1.2; margin: 0 0 10px 0; padding-left: 12px; border-left: 3px solid var(--accent); }
+.session-title { text-align: left; font-size: 1.5rem; font-weight: bold; line-height: 1.2; margin: 0 0 20px 0 !important; padding: 0 0 0 12px; }
+.session-title + .agenda { margin-top: 28px; }
 section.content:has(.first-session) { padding-top: 2.5rem !important; }
 
 .break-label { text-align: center; font-style: normal; font-size: 0.8rem; letter-spacing: 0.22em; text-transform: uppercase; color: var(--accent); text-shadow: 0 0 8px var(--accent-glow); margin: 0; padding: 0; }
