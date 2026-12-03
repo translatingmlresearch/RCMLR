@@ -64,7 +64,7 @@ section.content:has(.break-label) { padding-top: 0.5rem !important; padding-bott
 
 {{ new_block() }}
 
-<p class="break-label"><strong>Break (refreshments available)</strong></p>
+<p class="break-label"><strong>Break</strong></p>
 
 {{ new_block() }}
 
