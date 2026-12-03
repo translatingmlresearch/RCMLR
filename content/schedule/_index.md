@@ -75,7 +75,7 @@ section.content:has(.break-label) { padding-top: 0.5rem !important; padding-bott
 <table class="agenda">
 <colgroup><col style="width: 140px;"><col style="width: 45%;"><col></colgroup>
 <tbody>
-<tr><td class="time">13:00–13:30</td><td><span class="talk-type">Invited talk</span></td><td><span class="speaker-name">Mercy Asiedu</span><span class="speaker-aff">Google Research</span></td></tr>
+<tr><td class="time">13:00–13:30</td><td><span class="talk-type">Invited talk</span><span class="talk-title">Responsible AI in Health</span></td><td><span class="speaker-name">Mercy Asiedu</span><span class="speaker-aff">Google Research</span></td></tr>
 <tr><td class="time">13:30–14:00</td><td><span class="talk-type">Invited talk</span><span class="talk-title">Deep Learning in Medicine: Some Lessons from Epidemiology and Genomics</span></td><td><span class="speaker-name">Lyle Palmer</span><span class="speaker-aff">Adelaide University</span></td></tr>
 <tr><td class="time">14:00–14:45</td><td><span class="talk-type">Poster orals</span></td><td><span class="person"><span class="speaker-name">Stephen Peng</span><span class="speaker-aff">Boston Consulting Group</span></span><span class="person"><span class="speaker-name">Alyssa Unell</span><span class="speaker-aff">Stanford University</span></span><span class="person"><span class="speaker-name">Saanvi Subramanian</span><span class="speaker-aff">CalTech</span></span></td></tr>
 </tbody>
