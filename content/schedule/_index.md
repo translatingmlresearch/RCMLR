@@ -3,33 +3,35 @@ title = "Schedule"
 +++
 
 <style>
-:root { --accent: #3fd5ff; --accent-glow: rgba(63,213,255,0.55); --accent-soft: rgba(63,213,255,0.16); --muted: rgba(255,255,255,0.6); }
+:root { --accent: #3fd5ff; --accent-glow: rgba(63,213,255,0.55); --accent-soft: rgba(63,213,255,0.16); --accent-line: rgba(63,213,255,0.3); --muted: rgba(255,255,255,0.6); }
 
 .agenda { width: 100%; border-collapse: collapse; text-align: left; table-layout: fixed; }
-.agenda td { padding: 12px 12px; vertical-align: top; border-bottom: 1px solid var(--accent-soft); }
+.agenda td { padding: 8px 12px; vertical-align: top; border-bottom: 1px solid var(--accent-soft); line-height: 1.35; }
 .agenda td.time { white-space: nowrap; font-weight: bold; }
 
-.talk-type { display: block; color: var(--accent); font-size: 0.75rem; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; text-shadow: 0 0 8px var(--accent-glow), 0 0 20px rgba(63,213,255,0.25); margin-bottom: 3px; }
-.talk-title { display: block; font-weight: 600; line-height: 1.35; }
+.talk-type { display: block; color: var(--accent); font-size: 0.7rem; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; text-shadow: 0 0 8px var(--accent-glow), 0 0 20px rgba(63,213,255,0.25); margin-bottom: 1px; }
+.talk-title { display: block; font-weight: 500; }
 
 .speaker-name { display: block; font-weight: 600; }
 .speaker-aff { display: block; color: var(--muted); font-size: 0.9em; }
 
-.role { display: block; color: var(--accent); font-size: 0.7rem; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; text-shadow: 0 0 8px var(--accent-glow); margin: 10px 0 4px 0; }
-.role:first-child { margin-top: 0; }
-.person { display: block; margin-bottom: 4px; }
+.person { display: block; margin: 0 0 2px 0; }
 .person .speaker-name, .person .speaker-aff { display: inline; }
 .person .speaker-aff::before { content: " · "; }
 
-.session-title { text-align: left; font-size: 1.5rem; font-weight: bold; line-height: 1.2; margin: 0 0 14px 0; padding-left: 12px; border-left: 3px solid var(--accent); box-shadow: -6px 0 14px -6px var(--accent-glow); }
+.panel-people { display: grid; grid-template-columns: auto 1fr; column-gap: 14px; row-gap: 6px; align-items: start; }
+.role { color: var(--accent); font-size: 0.7rem; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; text-shadow: 0 0 8px var(--accent-glow); padding-top: 3px; white-space: nowrap; }
+
+.session-title { text-align: left; font-size: 1.5rem; font-weight: bold; line-height: 1.2; margin: 0 0 10px 0; padding-left: 12px; border-left: 3px solid var(--accent); }
 section.content:has(.first-session) { padding-top: 2.5rem !important; }
 
 .break-label { text-align: center; font-style: normal; font-size: 0.8rem; letter-spacing: 0.22em; text-transform: uppercase; color: var(--accent); text-shadow: 0 0 8px var(--accent-glow); margin: 0; padding: 0; }
 section.content { padding-top: 1.25rem !important; padding-bottom: 1.25rem !important; }
-section.content:has(.break-label) { padding-top: 0.5rem !important; padding-bottom: 0.5rem !important; border-top: 1px solid var(--accent-soft); border-bottom: 1px solid var(--accent-soft); }
+section.content:has(.break-label) { padding-top: 0.5rem !important; padding-bottom: 0.5rem !important; }
+.bg-alternating:has(.break-label) { border-top: 1px solid var(--accent-line); border-bottom: 1px solid var(--accent-line); box-shadow: inset 0 0 24px rgba(63,213,255,0.06); }
 
 @media (max-width: 640px) {
-  .agenda tr { display: block; padding: 10px 0; border-bottom: 1px solid var(--accent-soft); }
+  .agenda tr { display: block; padding: 8px 0; border-bottom: 1px solid var(--accent-soft); }
   .agenda td { display: block; border: none; padding: 3px 0; width: auto; }
 }
 </style>
@@ -58,7 +60,7 @@ section.content:has(.break-label) { padding-top: 0.5rem !important; padding-bott
 <tbody>
 <tr><td class="time">10:15–10:45</td><td><span class="talk-type">Invited talk</span><span class="talk-title">Towards an AI Virtual Lab for Human Genetics and Disease Discovery</span></td><td><span class="speaker-name">Joseph Powell</span><span class="speaker-aff">Garvan Institute</span></td></tr>
 <tr><td class="time">10:45–11:15</td><td><span class="talk-type">Invited talk</span><span class="talk-title">Capabilities and Risks of Frontier Biology Models and Agents in Scientific Hypothesis Generation</span></td><td><span class="speaker-name">Natasha Latysheva</span><span class="speaker-aff">Google DeepMind</span></td></tr>
-<tr><td class="time">11:15–12:00</td><td><span class="talk-type">Panel</span><span class="talk-title">AI Capability Claims in Biomedical Research: Keeping Up with the Evidence</span></td><td><span class="role">Moderator</span><span class="person"><span class="speaker-name">Brittany Trang</span><span class="speaker-aff">STAT News</span></span><span class="role">Panelists</span><span class="person"><span class="speaker-name">Kimberlee Weatherall</span><span class="speaker-aff">University of Sydney</span></span><span class="person"><span class="speaker-name">Joseph Powell</span><span class="speaker-aff">Garvan Institute</span></span><span class="person"><span class="speaker-name">Natasha Latysheva</span><span class="speaker-aff">Google DeepMind</span></span><span class="person"><span class="speaker-name">Anna Banaszak</span><span class="speaker-aff">Phylo</span></span></td></tr>
+<tr><td class="time">11:15–12:00</td><td><span class="talk-type">Panel</span><span class="talk-title">AI Capability Claims in Biomedical Research: Keeping Up with the Evidence</span></td><td><div class="panel-people"><span class="role">Moderator</span><div><span class="person"><span class="speaker-name">Brittany Trang</span><span class="speaker-aff">STAT News</span></span></div><span class="role">Panelists</span><div><span class="person"><span class="speaker-name">Kimberlee Weatherall</span><span class="speaker-aff">University of Sydney</span></span><span class="person"><span class="speaker-name">Joseph Powell</span><span class="speaker-aff">Garvan Institute</span></span><span class="person"><span class="speaker-name">Natasha Latysheva</span><span class="speaker-aff">Google DeepMind</span></span><span class="person"><span class="speaker-name">Anna Banaszak</span><span class="speaker-aff">Phylo</span></span></div></div></td></tr>
 </tbody>
 </table>
 
@@ -92,7 +94,7 @@ section.content:has(.break-label) { padding-top: 0.5rem !important; padding-bott
 <tbody>
 <tr><td class="time">15:10–15:40</td><td><span class="talk-type">Keynote</span><span class="talk-title">Closing the AI Trust Gap: From Capability Claims to Measurable Assurance</span></td><td><span class="speaker-name">Fang Chen</span><span class="speaker-aff">University of Technology Sydney</span></td></tr>
 <tr><td class="time">15:40–16:00</td><td><span class="talk-type">Case study</span><span class="talk-title">Deeply Personalised Computing Matters: Our Health in Our Hands as a Case Study on Closing the Translation Gap</span></td><td><span class="speaker-name">Hanna Suominen</span><span class="speaker-aff">Australian National University</span></td></tr>
-<tr><td class="time">16:00–16:45</td><td><span class="talk-type">Panel</span><span class="talk-title">From Diagnosis to Practice: How Can We Close the Translation Gap in Biomedical AI?</span></td><td><span class="role">Moderator</span><span class="person"><span class="speaker-name">Mohana Basu</span><span class="speaker-aff">Nature</span></span><span class="role">Panelists</span><span class="person"><span class="speaker-name">Fang Chen</span><span class="speaker-aff">UTS</span></span><span class="person"><span class="speaker-name">Hanna Suominen</span><span class="speaker-aff">ANU</span></span><span class="person"><span class="speaker-name">Mercy Asiedu</span><span class="speaker-aff">Google Research</span></span><span class="person"><span class="speaker-name">Lyle Palmer</span><span class="speaker-aff">Adelaide University</span></span></td></tr>
+<tr><td class="time">16:00–16:45</td><td><span class="talk-type">Panel</span><span class="talk-title">From Diagnosis to Practice: How Can We Close the Translation Gap in Biomedical AI?</span></td><td><div class="panel-people"><span class="role">Moderator</span><div><span class="person"><span class="speaker-name">Mohana Basu</span><span class="speaker-aff">Nature</span></span></div><span class="role">Panelists</span><div><span class="person"><span class="speaker-name">Fang Chen</span><span class="speaker-aff">UTS</span></span><span class="person"><span class="speaker-name">Hanna Suominen</span><span class="speaker-aff">ANU</span></span><span class="person"><span class="speaker-name">Mercy Asiedu</span><span class="speaker-aff">Google Research</span></span><span class="person"><span class="speaker-name">Lyle Palmer</span><span class="speaker-aff">Adelaide University</span></span></div></div></td></tr>
 <tr><td class="time">16:45–Close</td><td><span class="talk-type">Closing remarks</span></td><td><span class="speaker-name">Julia Meister</span><span class="speaker-aff">RCMLR Organizing Team</span></td></tr>
 </tbody>
 </table>
