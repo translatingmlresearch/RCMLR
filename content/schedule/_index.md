@@ -47,7 +47,7 @@ section.content:has(.break-label) { padding-top: 0.5rem !important; padding-bott
 <tbody>
 <tr><td class="time">09:00–09:10</td><td><span class="talk-type">Opening remarks</span></td><td><span class="speaker-name">Siobhan Sanford</span><span class="speaker-aff">RCMLR Organizing Team</span></td></tr>
 <tr><td class="time">09:10–09:30</td><td><span class="talk-type">Scene setter</span><span class="talk-title">A Decade of Fast Advances in AI for Science</span></td><td><span class="speaker-name">Liesbeth Venema</span><span class="speaker-aff">Nature Machine Intelligence</span></td></tr>
-<tr><td class="time">09:30–10:00</td><td><span class="talk-type">Keynote</span><span class="talk-title">[AI policy and regulation]</span></td><td><span class="speaker-name">Kimberlee Weatherall</span><span class="speaker-aff">University of Sydney</span></td></tr>
+<tr><td class="time">09:30–10:00</td><td><span class="talk-type">Keynote</span><span class="talk-title">AI policy and regulation</span></td><td><span class="speaker-name">Kimberlee Weatherall</span><span class="speaker-aff">University of Sydney</span></td></tr>
 </tbody>
 </table>
 
@@ -62,9 +62,9 @@ section.content:has(.break-label) { padding-top: 0.5rem !important; padding-bott
 <table class="agenda">
 <colgroup><col style="width: 140px;"><col style="width: 45%;"><col></colgroup>
 <tbody>
-<tr><td class="time">10:15–10:45</td><td><span class="talk-type">Invited talk</span><span class="talk-title">Towards an AI Virtual Lab for Human Genetics and Disease Discovery</span></td><td><span class="speaker-name">Joseph Powell</span><span class="speaker-aff">Garvan Institute</span></td></tr>
+<tr><td class="time">10:15–10:45</td><td><span class="talk-type">Invited talk</span><span class="talk-title">What a Breakthrough Looks Like in Biomedical Science</span></td><td><span class="speaker-name">Jonathan Golob</span><span class="speaker-aff">GSK AI</span></td></tr>
 <tr><td class="time">10:45–11:15</td><td><span class="talk-type">Invited talk</span><span class="talk-title">Capabilities and Risks of Frontier Biology Models and Agents in Scientific Hypothesis Generation</span></td><td><span class="speaker-name">Natasha Latysheva</span><span class="speaker-aff">Google DeepMind</span></td></tr>
-<tr><td class="time">11:15–12:00</td><td><span class="talk-type">Panel</span><span class="talk-title">AI Capability Claims in Biomedical Research: Keeping Up with the Evidence</span></td><td><span class="panel-line"><span class="role">Moderator</span><span class="person"><span class="speaker-name">Brittany Trang</span><span class="speaker-aff">STAT News</span></span></span><span class="panel-line"><span class="role">Panelists</span><span class="person"><span class="speaker-name">Kimberlee Weatherall</span><span class="speaker-aff">University of Sydney</span></span><span class="person"><span class="speaker-name">Joseph Powell</span><span class="speaker-aff">Garvan Institute</span></span><span class="person"><span class="speaker-name">Natasha Latysheva</span><span class="speaker-aff">Google DeepMind</span></span><span class="person"><span class="speaker-name">Anna Banaszak</span><span class="speaker-aff">Phylo</span></span></span></td></tr>
+<tr><td class="time">11:15–12:00</td><td><span class="talk-type">Panel</span><span class="talk-title">AI Capability Claims in Biomedical Research: Keeping Up with the Evidence</span></td><td><span class="panel-line"><span class="role">Moderator</span><span class="person"><span class="speaker-name">Brittany Trang</span><span class="speaker-aff">STAT News</span></span></span><span class="panel-line"><span class="role">Panelists</span><span class="person"><span class="speaker-name">Kimberlee Weatherall</span><span class="speaker-aff">University of Sydney</span></span><span class="person"><span class="speaker-name">Jonathan Golob</span><span class="speaker-aff">GSK AI</span></span><span class="person"><span class="speaker-name">Natasha Latysheva</span><span class="speaker-aff">Google DeepMind</span></span><span class="person"><span class="speaker-name">Anna Banaszak</span><span class="speaker-aff">Phylo</span></span></span></td></tr>
 </tbody>
 </table>
 
@@ -79,7 +79,7 @@ section.content:has(.break-label) { padding-top: 0.5rem !important; padding-bott
 <table class="agenda">
 <colgroup><col style="width: 140px;"><col style="width: 45%;"><col></colgroup>
 <tbody>
-<tr><td class="time">13:00–13:30</td><td><span class="talk-type">Invited talk</span><span class="talk-title">[Responsible AI in Health]</span></td><td><span class="speaker-name">Mercy Asiedu</span><span class="speaker-aff">Google Research</span></td></tr>
+<tr><td class="time">13:00–13:30</td><td><span class="talk-type">Invited talk</span><span class="talk-title">AI’s Hippocratic Oath: Is “Do No Harm” Possible in a World of Biased Data?</span></td><td><span class="speaker-name">Mercy Asiedu</span><span class="speaker-aff">Google Research</span></td></tr>
 <tr><td class="time">13:30–14:00</td><td><span class="talk-type">Invited talk</span><span class="talk-title">Deep Learning in Medicine: Some Lessons from Epidemiology and Genomics</span></td><td><span class="speaker-name">Lyle Palmer</span><span class="speaker-aff">Adelaide University</span></td></tr>
 <tr><td class="time">14:00–14:45</td><td><span class="talk-type">Poster orals</span></td><td><span class="person"><span class="speaker-name">Stephen Peng</span><span class="speaker-aff">Boston Consulting Group</span></span><span class="person"><span class="speaker-name">Alyssa Unell</span><span class="speaker-aff">Stanford University</span></span><span class="person"><span class="speaker-name">Saanvi Subramanian</span><span class="speaker-aff">CalTech</span></span></td></tr>
 </tbody>
