@@ -48,7 +48,7 @@ tr.cancelled td.time, tr.cancelled .talk-title, tr.cancelled .speaker-name, tr.c
 <table class="agenda">
 <colgroup><col style="width: 140px;"><col style="width: 45%;"><col></colgroup>
 <tbody>
-<tr><td class="time">09:00–09:10</td><td><span class="talk-type">Opening remarks</span></td><td><span class="speaker-name">Siobhan Sanford</span><span class="speaker-aff">RCMLR Organizing Team</span></td></tr>
+<tr><td class="time">09:20–09:30</td><td><span class="talk-type">Opening remarks</span></td><td><span class="speaker-name">Siobhan Sanford</span><span class="speaker-aff">RCMLR Organizing Team</span></td></tr>
 <tr class="cancelled"><td class="time">09:10–09:30</td><td><span class="talk-type">Scene setter</span><span class="talk-title">A Decade of Fast Advances in AI for Science</span><span class="cancelled-tag">Cancelled</span></td><td><span class="speaker-name">Liesbeth Venema</span><span class="speaker-aff">Nature Machine Intelligence</span></td></tr>
 <tr><td class="time">09:30–10:00</td><td><span class="talk-type">Keynote</span><span class="talk-title">AI policy and regulation</span></td><td><span class="speaker-name">Kimberlee Weatherall</span><span class="speaker-aff">University of Sydney</span></td></tr>
 </tbody>
