@@ -34,6 +34,9 @@ section.content { padding-top: 1.25rem !important; padding-bottom: 1.25rem !impo
 section.content:has(.break-label) { padding-top: 0.5rem !important; padding-bottom: 0.5rem !important; }
 .bg-alternating:has(.break-label) { border-top: 1px solid var(--accent-line); border-bottom: 1px solid var(--accent-line); box-shadow: inset 0 0 24px rgba(63,213,255,0.06); }
 
+.cancelled-tag { display: inline-block; margin-top: 4px; padding: 1px 9px; border: 1px solid #ff7b7b; border-radius: 999px; color: #ff9a9a; font-size: 0.65rem; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; }
+tr.cancelled td.time, tr.cancelled .talk-title, tr.cancelled .speaker-name, tr.cancelled .speaker-aff { opacity: 0.5; text-decoration: line-through; }
+  
 @media (max-width: 640px) {
   .agenda tr { display: block; padding: 8px 0; border-bottom: 1px solid var(--accent-soft); }
   .agenda td { display: block; border: none; padding: 3px 0; width: auto; }
@@ -46,7 +49,7 @@ section.content:has(.break-label) { padding-top: 0.5rem !important; padding-bott
 <colgroup><col style="width: 140px;"><col style="width: 45%;"><col></colgroup>
 <tbody>
 <tr><td class="time">09:00–09:10</td><td><span class="talk-type">Opening remarks</span></td><td><span class="speaker-name">Siobhan Sanford</span><span class="speaker-aff">RCMLR Organizing Team</span></td></tr>
-<tr><td class="time">09:10–09:30</td><td><span class="talk-type">Scene setter</span><span class="talk-title">A Decade of Fast Advances in AI for Science</span></td><td><span class="speaker-name">Liesbeth Venema</span><span class="speaker-aff">Nature Machine Intelligence</span></td></tr>
+<tr class="cancelled"><td class="time">09:10–09:30</td><td><span class="talk-type">Scene setter</span><span class="talk-title">A Decade of Fast Advances in AI for Science</span><span class="cancelled-tag">Cancelled</span></td><td><span class="speaker-name">Liesbeth Venema</span><span class="speaker-aff">Nature Machine Intelligence</span></td></tr>
 <tr><td class="time">09:30–10:00</td><td><span class="talk-type">Keynote</span><span class="talk-title">AI policy and regulation</span></td><td><span class="speaker-name">Kimberlee Weatherall</span><span class="speaker-aff">University of Sydney</span></td></tr>
 </tbody>
 </table>
